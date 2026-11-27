@@ -19,7 +19,9 @@ walk through it live.
 |---|---|
 | [`systems/`](systems/) | One document per system: problem, architecture, what it runs on, current state |
 | [`decisions/`](decisions/) | Architecture Decision Records: what was decided, why, and what was traded away |
-| [`practices/`](practices/) | How I work: spec-driven development, evals, subagents, production runbooks |
+| [`practices/`](practices/) | How I work: spec-driven development, evals, tenant isolation, client engagements, production runbooks |
+
+Versión en español: [README.es.md](README.es.md).
 
 ## Systems
 
@@ -31,6 +33,20 @@ walk through it live.
   a vendor-heavy agent I built, measured and shut down.
 - **[Model consumption governance](systems/model-governance.md)** — Inventory of every API call point
   across the organisation, routing criteria per task, and what the numbers actually said.
+- **[Terce OE](systems/terce-oe.md)** — Payroll operations platform, in production for Terce. Email
+  requests become reviewed tasks and load into Buk. Row-level security as the only access boundary,
+  700+ automated tests.
+- **[Maqgo](systems/maqgo.md)** — Heavy machinery rental marketplace. An inherited application I
+  audited before real money went through it. Server-side pricing, payout state machine, idempotent
+  checkout.
+
+## Working with clients
+
+- **[Multi-tenant data isolation](practices/multi-tenant-security.md)** — How one application serves
+  several organisations without one seeing another's data, and what only testing against a real
+  database reveals.
+- **[Running a fixed-scope build](practices/client-engagement.md)** — Signed spec first, milestones
+  you can watch working, what I ask of the client, and who owns the result.
 
 ## A note on honesty
 
