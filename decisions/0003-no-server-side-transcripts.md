@@ -1,6 +1,13 @@
 # ADR-0003 — Do not persist student conversations
 
-**System:** Lumia · **Status:** accepted, non-negotiable · *written retrospectively*
+**System:** Lumia · **Status:** amended by [ADR-0006](0006-keep-conversations-four-days.md) on
+30 October 2026 · *written retrospectively*
+
+> **What still holds and what changed.** The parent never sees a conversation. That part is
+> unchanged and remains non-negotiable. The other half of this decision, that nothing is stored on
+> the server, stopped being true on 30 October 2026: the text of a session is now kept for four days
+> so the assistant can resume it, then deleted. The record below is left as it was written, because
+> it describes the decision as it stood. ADR-0006 explains the change.
 
 ## Context
 

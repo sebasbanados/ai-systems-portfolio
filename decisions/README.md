@@ -15,6 +15,10 @@ happened.
 |---|---|---|
 | [0001](0001-postgres-only-drop-external-embedder.md) | Managed Postgres only, drop the external embedder | Brain |
 | [0002](0002-model-choice-for-the-tutor.md) | Keep the fast model on the tutoring chat | Lumia |
-| [0003](0003-no-server-side-transcripts.md) | Do not persist student conversations | Lumia |
+| [0003](0003-no-server-side-transcripts.md) | Do not persist student conversations (amended by 0006) | Lumia |
 | [0004](0004-provenance-and-a-human-promotion-gate.md) | Provenance as a first-class property, with a human promotion gate | Design system infrastructure |
 | [0005](0005-decommission-the-meeting-agent.md) | Decommission the meeting agent | Meeting Scribe |
+| [0006](0006-keep-conversations-four-days.md) | Keep a student's conversation for four days, to resume it | Lumia |
+
+ADR-0006 is the exception to the note above: it summarises a record written when the decision was
+made.

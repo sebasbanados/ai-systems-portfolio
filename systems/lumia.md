@@ -35,13 +35,18 @@ money to a family: a model that miscounts points is not a charming quirk.
 
 ## Privacy as a design constraint, not a policy page
 
-Conversations are not persisted server-side. The parent dashboard shows **signals, not content**:
-minutes worked, topics covered, quiz results, streak. It never shows what the child said. When memory
-was added so the assistant could pick up where a student struggled, distillation was given explicit
+A parent never sees a conversation. The parent dashboard shows **signals, not content**: minutes
+worked, topics covered, quiz results, streak. It never shows what the child said. When memory was
+added so the assistant could pick up where a student struggled, distillation was given explicit
 rules restricting it to academic content and excluding anything personal or emotional.
 
 This was a deliberate trade. A product that showed parents the transcripts would be easier to sell
 and would destroy the child's willingness to admit they do not understand something.
+
+For most of the product's life, conversations were not stored on the server at all. Since October
+2026 the text of a session is kept for four days so the assistant can resume where the student left
+off, and then deleted. Turns that carry a risk signal are never stored, and the parent still sees
+none of it. See [ADR-0006](../decisions/0006-keep-conversations-four-days.md).
 
 An early bug proved the point: chat history was keyed globally in browser storage instead of per
 user, so two accounts on the same device could see each other's history. Server-side data was
@@ -74,3 +79,4 @@ the student. The school reviewed it and invited me to present it at their techno
 
 - [ADR-0002: Keep the fast model on the tutoring chat](../decisions/0002-model-choice-for-the-tutor.md)
 - [ADR-0003: Do not persist student conversations](../decisions/0003-no-server-side-transcripts.md)
+- [ADR-0006: Keep a student's conversation for four days, to resume it](../decisions/0006-keep-conversations-four-days.md)
